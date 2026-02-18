@@ -1,0 +1,10 @@
+{
+    "python.analysis.extraPaths": [
+        "./"
+    ],
+    "python.autoComplete.extraPaths": [
+        "./"
+    ],
+    "python.linting.enabled": true,
+    "python.linting.pylintEnabled": true
+}
