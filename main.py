@@ -65,7 +65,7 @@ while True:
     }
     cv2.putText(frame, f"Mode: {mode_names[current_mode]}",
                 (frame.shape[1] - 260, 30),
-                cv2.FONT_HERSHEY_SIMPLEX, 0.7, (200, 200, 0), 2)
+                cv2.FONT_HERSHEY_SIMPLEX, 0.7, (200, 250, 0), 2)
 
     cv2.imshow("Pose Intelligence System", frame)
 

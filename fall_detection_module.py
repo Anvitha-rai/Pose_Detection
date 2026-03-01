@@ -94,7 +94,7 @@ class FallDetectionModule:
             if angle > 90:
                 angle = 180 - angle
                 
-            cv2.putText(frame, f"Tilt: {int(angle)}°", 
+            cv2.putText(frame, f"Tilt: {int(angle)}", 
                        (20, 140), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (255, 255, 255), 2)
             
             # Severe tilt = fall
